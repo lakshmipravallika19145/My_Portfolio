@@ -620,9 +620,8 @@ export default function HangingIdCard() {
             transformOrigin: '50% 50%',
             touchAction: 'none',
           }}
-          className={`relative w-[274px] sm:w-[294px] rounded-[18px] border-2 border-ink bg-[#fcfaf6] p-2.5 will-change-transform transition-colors ${
-            isDragging ? 'cursor-grabbing' : 'cursor-grab'
-          }`}
+          className={`relative w-[274px] sm:w-[294px] rounded-[18px] border-2 border-ink bg-[#fcfaf6] p-2.5 will-change-transform transition-colors ${isDragging ? 'cursor-grabbing' : 'cursor-grab'
+            }`}
         >
           {/* Twin metallic suspension eyelets matching EYELET_INSET_X / EYELET_INSET_Y */}
           <span
@@ -692,7 +691,7 @@ export default function HangingIdCard() {
                   <p className="text-[8px] font-semibold uppercase tracking-[0.14em] text-ink/45">
                     Academic Year
                   </p>
-                  <p className="text-[10.5px] font-bold text-ink mt-0.5">2026–2027</p>
+                  <p className="text-[10.5px] font-bold text-ink mt-0.5">2023–2027</p>
                 </div>
                 <div className="bg-[#f8f6f2] rounded-lg px-2.5 py-1.5 border border-ink/5">
                   <p className="text-[8px] font-semibold uppercase tracking-[0.14em] text-ink/45">
